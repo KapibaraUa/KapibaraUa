@@ -1,25 +1,45 @@
-<h1 align="center">Hi 👋, I'm Artem</h1>
-<h3 align="center">A passionate full-stack developer from Odessa is the capital of world)</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kapibaraua&label=Profile%20views&color=0e75b6&style=flat" alt="kapibaraua" /> </p>
+<!-- 16-bit Pixel Cartridge Hero (Real pixelated avatar + animated Odesa lighthouse & capybara) -->
+<img src="./assets/hero-pixel.svg" alt="KapibaraUa — 16-bit Pixel Cartridge" width="100%" />
 
-- 🔭 I’m currently working on [CPP OOP COURSE](https://github.com/KapibaraUa/OOP-C-)
+<br />
 
-- 🌱 I’m currently learning **CPP OOP COURSE**
+<!-- Live Arcade: Starfighter blasting my real GitHub contribution graph -->
+<img src="./assets/commit-shooter.gif" alt="Commit Invaders — Space Shooter over KapibaraUa's real GitHub contributions" width="100%" />
 
-- 👨‍💻 All of my projects are available at [idk](idk)
+<br />
 
-- 📝 I regularly write articles on [idk](idk)
+<!-- Interactive r/place 16x8 Community Pixel Wall -->
+<img src="./assets/place-canvas.svg" alt="Interactive r/place pixel wall on KapibaraUa profile" width="100%" />
 
-- 💬 Ask me about **Animals,gambling**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p>
+  <sub><b>Draw a pixel on my profile!</b> Pick a color below, change the cell (<code>A1</code>–<code>P8</code>) in the Issue title, and hit <b>Submit</b> — updates live in ~10s:</sub>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+<p>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:red&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20RED%20-f43f5e?style=flat-square" alt="Red"/></a>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:orange&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20ORANGE%20-f97316?style=flat-square" alt="Orange"/></a>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:yellow&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20YELLOW%20-facc15?style=flat-square" alt="Yellow"/></a>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:green&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20GREEN%20-4ade80?style=flat-square" alt="Green"/></a>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:teal&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20TEAL%20-2dd4bf?style=flat-square" alt="Teal"/></a>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:cyan&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20CYAN%20-38bdf8?style=flat-square" alt="Cyan"/></a>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:blue&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20BLUE%20-3b82f6?style=flat-square" alt="Blue"/></a>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:purple&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20PURPLE%20-a855f7?style=flat-square" alt="Purple"/></a>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:pink&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20PINK%20-f472b6?style=flat-square" alt="Pink"/></a>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:white&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20WHITE%20-f8fafc?style=flat-square" alt="White"/></a>
+  <a href="https://github.com/KapibaraUa/KapibaraUa/issues/new?title=place:N4:dark&body=Change+N4+in+the+title+to+any+cell+(A1-P8)+and+click+Submit!"><img src="https://img.shields.io/badge/%20ERASE%20-161b22?style=flat-square" alt="Erase"/></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kapibaraua&show_icons=true&locale=en&layout=compact" alt="kapibaraua" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kapibaraua&show_icons=true&locale=en" alt="kapibaraua" /></p>
+---
+
+### `SELECTED CARTRIDGES`
+
+- **[`streamer`](https://github.com/KapibaraUa/streamer)** — local live-stream clipper & vertical `1080×1920` MP4 renderer for Twitch and Kick (`Python` · `FFmpeg`)
+- **[`HuntClip`](https://github.com/KapibaraUa/HuntClip)** — autonomous AI highlight finder via Gemini Multimodal Native (frames + audio) + CapCut Desktop (`Python` · `Gemini`)
+- **[`project-nest_241`](https://github.com/KapibaraUa/project-nest_241)** — NestJS 12 + TypeORM + PostgreSQL backend with Vitest E2E suite (`TypeScript`)
+- **[`amazon-clone`](https://github.com/KapibaraUa/amazon-clone)** — e-commerce frontend on React 19 + Router v7 + Vite 8 (`TypeScript`)
+- **[`C-_.net.movie_catalog_LINQ`](https://github.com/KapibaraUa/C-_.net.movie_catalog_LINQ)** — strongly typed movie catalog & LINQ query engine (`C#` · `.NET`)
+- **[`discord-SakuraPink-theme`](https://github.com/KapibaraUa/discord-SakuraPink-theme)** — custom sakura-pink CSS theme for Discord (`CSS`)
