@@ -7,6 +7,8 @@ pixel-art Odesa night sea + lighthouse + bobbing capybara diorama.
 
 from __future__ import annotations
 
+import base64
+import io
 from pathlib import Path
 from PIL import Image, ImageEnhance
 
@@ -17,37 +19,32 @@ AVATAR_SRC = Path(
 OUT_SVG = ROOT / "assets" / "hero-pixel.svg"
 
 
-def build_pixel_avatar_rects(avatar_path: Path, x0: int, y0: int, grid: int = 35, px: int = 4) -> str:
-    """Convert the uploaded meme portrait into a crisp 16-bit quantized SVG pixel mosaic."""
+def build_pixel_avatar_image(avatar_path: Path, x0: int, y0: int, grid: int = 70, display_size: int = 140) -> str:
+    """Convert the uploaded meme portrait into a detailed 32-bit pixel-art PNG embedded cleanly in SVG."""
     im = Image.open(avatar_path).convert("RGB")
     w, h = im.size
-    # Square crop framing head + giant round white Adidas orb + shrugging hands
-    size = int(min(w, h) * 0.88)
-    left = int((w - size) * 0.56)
+    # Square crop framing head + giant round white Adidas orb + both shrugging hands
+    size = int(min(w, h) * 0.90)
+    left = int((w - size) * 0.54)
     top = int(h * 0.01)
     im = im.crop((left, top, left + size, top + size))
-    im = ImageEnhance.Sharpness(im).enhance(1.4)
-    im = ImageEnhance.Contrast(im).enhance(1.18)
-    im = ImageEnhance.Color(im).enhance(1.12)
-    small = im.resize((grid, grid), Image.Resampling.BILINEAR)
-    # Quantize to 28 crisp retro colors (keeps face, black stripes & white orb super readable)
-    quant = small.quantize(colors=28, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).convert("RGB")
+    im = ImageEnhance.Sharpness(im).enhance(1.5)
+    im = ImageEnhance.Contrast(im).enhance(1.14)
+    im = ImageEnhance.Color(im).enhance(1.1)
 
-    rects: list[str] = []
-    # Merge horizontal runs of identical colors for compact SVG
-    for row in range(grid):
-        col = 0
-        while col < grid:
-            r, g, b = quant.getpixel((col, row))
-            run = 1
-            while col + run < grid and quant.getpixel((col + run, row)) == (r, g, b):
-                run += 1
-            color = f"#{r:02x}{g:02x}{b:02x}"
-            rects.append(
-                f'<rect x="{x0 + col * px}" y="{y0 + row * px}" width="{run * px}" height="{px}" fill="{color}"/>'
-            )
-            col += run
-    return "\n      ".join(rects)
+    small = im.resize((grid, grid), Image.Resampling.LANCZOS)
+    # 64-color crisp retro palette (preserves facial features, adidas logo & stripes clearly)
+    quant = small.quantize(colors=64, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).convert("RGB")
+    # Upscale with NEAREST to display_size*2 (280x280) so every browser renders razor-sharp pixels even without CSS support
+    crisp = quant.resize((display_size * 2, display_size * 2), Image.Resampling.NEAREST)
+
+    buf = io.BytesIO()
+    crisp.save(buf, format="PNG", optimize=True)
+    b64 = base64.b64encode(buf.getvalue()).decode("ascii")
+    return (
+        f'<image x="{x0}" y="{y0}" width="{display_size}" height="{display_size}" '
+        f'href="data:image/png;base64,{b64}" style="image-rendering: pixelated;" />'
+    )
 
 
 def px_grid_to_rects(rows: list[str], palette: dict[str, str], x0: int, y0: int, px: int) -> str:
@@ -71,7 +68,7 @@ def px_grid_to_rects(rows: list[str], palette: dict[str, str], x0: int, y0: int,
 
 
 def build_hero_svg() -> str:
-    avatar_rects = build_pixel_avatar_rects(AVATAR_SRC, x0=30, y0=40, grid=35, px=4)
+    avatar_rects = build_pixel_avatar_image(AVATAR_SRC, x0=30, y0=40, grid=70, display_size=140)
 
     # Hand-crafted 16-bit pixel Odesa lighthouse on pier (4px pixel unit)
     lighthouse_art = [
