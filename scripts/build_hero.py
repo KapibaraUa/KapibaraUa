@@ -12,22 +12,26 @@ from PIL import Image, ImageEnhance
 
 ROOT = Path(__file__).resolve().parent.parent
 AVATAR_SRC = Path(
-    r"C:\Users\artem\.gemini\antigravity\brain\151a0f27-3ec5-4522-b0f6-8ebb1b647c1b\scratch\avatar.png"
+    r"C:\Users\artem\.gemini\antigravity\brain\151a0f27-3ec5-4522-b0f6-8ebb1b647c1b\.user_uploaded\media_1798069979404_f51318ac.jpg"
 )
 OUT_SVG = ROOT / "assets" / "hero-pixel.svg"
 
 
-def build_pixel_avatar_rects(avatar_path: Path, x0: int, y0: int, grid: int = 28, px: int = 5) -> str:
-    """Convert the real dachshund-in-goggles avatar into a crisp 16-bit quantized SVG pixel mosaic."""
+def build_pixel_avatar_rects(avatar_path: Path, x0: int, y0: int, grid: int = 35, px: int = 4) -> str:
+    """Convert the uploaded meme portrait into a crisp 16-bit quantized SVG pixel mosaic."""
     im = Image.open(avatar_path).convert("RGB")
     w, h = im.size
-    # Tight square crop focused on the dog's face + chunky aviator goggles
-    im = im.crop((int(w * 0.03), int(h * 0.02), int(w * 0.90), int(h * 0.89)))
+    # Square crop framing head + giant round white Adidas orb + shrugging hands
+    size = int(min(w, h) * 0.88)
+    left = int((w - size) * 0.56)
+    top = int(h * 0.01)
+    im = im.crop((left, top, left + size, top + size))
+    im = ImageEnhance.Sharpness(im).enhance(1.4)
     im = ImageEnhance.Contrast(im).enhance(1.18)
-    im = ImageEnhance.Color(im).enhance(1.15)
+    im = ImageEnhance.Color(im).enhance(1.12)
     small = im.resize((grid, grid), Image.Resampling.BILINEAR)
-    # Quantize to 22 crisp retro colors (no noisy dithering)
-    quant = small.quantize(colors=22, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).convert("RGB")
+    # Quantize to 28 crisp retro colors (keeps face, black stripes & white orb super readable)
+    quant = small.quantize(colors=28, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).convert("RGB")
 
     rects: list[str] = []
     # Merge horizontal runs of identical colors for compact SVG
@@ -67,7 +71,7 @@ def px_grid_to_rects(rows: list[str], palette: dict[str, str], x0: int, y0: int,
 
 
 def build_hero_svg() -> str:
-    avatar_rects = build_pixel_avatar_rects(AVATAR_SRC, x0=30, y0=40, grid=28, px=5)
+    avatar_rects = build_pixel_avatar_rects(AVATAR_SRC, x0=30, y0=40, grid=35, px=4)
 
     # Hand-crafted 16-bit pixel Odesa lighthouse on pier (4px pixel unit)
     lighthouse_art = [
