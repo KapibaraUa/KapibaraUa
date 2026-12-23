@@ -264,7 +264,7 @@ def build_hero_svg() -> str:
     {chips_svg}
 
     <!-- Bottom cartridge hint -->
-    <text x="200" y="198" fill="#64748b" font-size="10.5" class="mono">↓ SCROLL FOR LIVE COMMIT SPACE SHOOTER + INTERACTIVE r/place CANVAS</text>
+    <text x="200" y="198" fill="#64748b" font-size="10.5" class="mono">↓ LIVE COMMIT INVADERS ARCADE · UPDATED DAILY FROM REAL COMMITS</text>
   </g>
 
   <!-- ==================== RIGHT: ANIMATED 16-BIT ODESA NIGHT SEA DIORAMA ==================== -->
